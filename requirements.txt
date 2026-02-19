@@ -1,0 +1,14 @@
+chromadb
+sentence-transformers
+llama-cpp-python
+langchain==1.2.10
+langchain-classic
+langchain-community
+cssselect
+protobuf==3.20.3
+langchain_huggingface
+huggingface-hub
+langchain-text-splitters
+pypdf
+
+
